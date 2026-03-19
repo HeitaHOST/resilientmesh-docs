@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ResilientMesh</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #0a0a0f;
+      --surface:  #11131b;
+      --border:   rgba(255,255,255,0.07);
+      --green:    #00E676;
+      --green-dim:#00c853;
+      --text:     rgba(255,255,255,0.88);
+      --muted:    rgba(255,255,255,0.45);
+      --accent:   #4DD0E1;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      margin: 0 -16px;
+      padding: 60px 32px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #00E676, #00C853);
+      margin-bottom: 20px;
+    }
+
+    .logo svg { width: 36px; height: 36px; }
+
+    h1 {
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .updated-badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: rgba(0,230,118,0.1);
+      border: 1px solid rgba(0,230,118,0.25);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 48px auto 0;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(0,230,118,0.12);
+      border: 1px solid rgba(0,230,118,0.2);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 14px; color: var(--text); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li { margin-bottom: 7px; font-size: 15px; }
+
+    .highlight-box {
+      background: rgba(0,230,118,0.07);
+      border: 1px solid rgba(0,230,118,0.18);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      color: rgba(255,255,255,0.8);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .highlight-box strong { color: var(--green); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    th {
+      background: rgba(255,255,255,0.05);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-green { background: rgba(0,230,118,0.15); color: #00E676; }
+    .badge-blue  { background: rgba(77,208,225,0.15); color: #4DD0E1; }
+    .badge-red   { background: rgba(239,68,68,0.15);  color: #f87171; }
+
+    a { color: var(--accent); }
+
+    .contact-card {
+      background: rgba(77,208,225,0.07);
+      border: 1px solid rgba(77,208,225,0.18);
+      border-radius: 14px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .contact-icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+
+    .contact-info p { margin: 0; font-size: 14px; }
+    .contact-info strong { color: #fff; font-size: 15px; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="4" fill="white"/>
+      <circle cx="18" cy="6"  r="2.5" fill="white" opacity="0.85"/>
+      <circle cx="29" cy="12" r="2.5" fill="white" opacity="0.85"/>
+      <circle cx="29" cy="24" r="2.5" fill="white" opacity="0.85"/>
+      <circle cx="18" cy="30" r="2.5" fill="white" opacity="0.85"/>
+      <circle cx="7"  cy="24" r="2.5" fill="white" opacity="0.85"/>
+      <circle cx="7"  cy="12" r="2.5" fill="white" opacity="0.85"/>
+      <line x1="18" y1="18" x2="18" y2="8.5"  stroke="white" stroke-width="1.5" opacity="0.6"/>
+      <line x1="18" y1="18" x2="27" y2="13.5" stroke="white" stroke-width="1.5" opacity="0.6"/>
+      <line x1="18" y1="18" x2="27" y2="22.5" stroke="white" stroke-width="1.5" opacity="0.6"/>
+      <line x1="18" y1="18" x2="18" y2="27.5" stroke="white" stroke-width="1.5" opacity="0.6"/>
+      <line x1="18" y1="18" x2="9"  y2="22.5" stroke="white" stroke-width="1.5" opacity="0.6"/>
+      <line x1="18" y1="18" x2="9"  y2="13.5" stroke="white" stroke-width="1.5" opacity="0.6"/>
+    </svg>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="hero-sub">ResilientMesh — Secure Mesh Messaging</p>
+  <span class="updated-badge">Last updated: March 19, 2026</span>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <p class="toc-title">Contents</p>
+    <ol>
+      <li><a href="#overview">Overview &amp; Key Principles</a></li>
+      <li><a href="#data-collected">Data We Collect</a></li>
+      <li><a href="#how-used">How We Use Your Data</a></li>
+      <li><a href="#encryption">End-to-End Encryption</a></li>
+      <li><a href="#sharing">Data Sharing &amp; Third Parties</a></li>
+      <li><a href="#retention">Data Retention</a></li>
+      <li><a href="#your-rights">Your Rights</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section id="overview">
+    <h2><span class="section-num">1</span> Overview &amp; Key Principles</h2>
+    <p>ResilientMesh ("we", "us", "our") is a privacy-first messaging application designed for resilient, community-oriented communication. We built ResilientMesh with the following core privacy principles:</p>
+    <ul>
+      <li><strong>Minimal collection</strong> — we collect only what is strictly necessary to provide the service.</li>
+      <li><strong>End-to-end encryption</strong> — messages between users are encrypted on your device and can only be read by the intended recipient.</li>
+      <li><strong>No advertising</strong> — we do not sell your data or use it for targeted advertising.</li>
+      <li><strong>Your data, your control</strong> — you can delete your account and all associated data at any time.</li>
+    </ul>
+    <p>This policy applies to the ResilientMesh Android application (package name: <code>com.resilientmesh</code>) and any related services we operate.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="data-collected">
+    <h2><span class="section-num">2</span> Data We Collect</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Data</th>
+          <th>Required?</th>
+          <th>Encrypted?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Account</strong></td>
+          <td>Email address, display name, password (hashed)</td>
+          <td><span class="badge badge-red">Required</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Profile</strong></td>
+          <td>Avatar photo, bio, city, interests, social links</td>
+          <td><span class="badge badge-blue">Optional</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Messages</strong></td>
+          <td>Message content, timestamps, delivery receipts</td>
+          <td><span class="badge badge-red">Required</span></td>
+          <td><span class="badge badge-green">End-to-end</span></td>
+        </tr>
+        <tr>
+          <td><strong>Media</strong></td>
+          <td>Photos and videos you choose to send</td>
+          <td><span class="badge badge-blue">Optional</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Contacts</strong></td>
+          <td>User IDs of people you have added as contacts</td>
+          <td><span class="badge badge-red">Required</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Location</strong></td>
+          <td>City (text, entered by you). No GPS coordinates are collected.</td>
+          <td><span class="badge badge-blue">Optional</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Device</strong></td>
+          <td>FCM push token (for notifications), online status, last seen timestamp</td>
+          <td><span class="badge badge-blue">Optional</span></td>
+          <td><span class="badge badge-green">In transit</span></td>
+        </tr>
+        <tr>
+          <td><strong>Usage</strong></td>
+          <td>No analytics, no crash reporting SDKs are included in the current release.</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do <strong>not</strong> collect: GPS location, device identifiers (IMEI, advertising ID), contacts from your phone's address book, call logs, or browsing history.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="how-used">
+    <h2><span class="section-num">3</span> How We Use Your Data</h2>
+    <p>We use the data we collect solely to provide and improve the ResilientMesh service:</p>
+    <ul>
+      <li><strong>Account management</strong> — creating and authenticating your account.</li>
+      <li><strong>Messaging</strong> — routing encrypted messages to the correct recipient.</li>
+      <li><strong>Push notifications</strong> — sending you a notification when you receive a new message or when someone interacts with your posts. Notifications do not contain the decrypted message body.</li>
+      <li><strong>Community features</strong> — displaying posts, community membership, and social interactions you initiate.</li>
+      <li><strong>Online status</strong> — showing your contacts whether you are currently active in the app, if you enable this feature.</li>
+    </ul>
+    <p>We do <strong>not</strong> use your data for: advertising profiling, sale to third parties, training AI/ML models, or any purpose unrelated to operating the service.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="encryption">
+    <h2><span class="section-num">4</span> End-to-End Encryption</h2>
+
+    <div class="highlight-box">
+      <p><strong>All direct messages and group messages in ResilientMesh are end-to-end encrypted.</strong> This means your messages are encrypted on your device before being sent and can only be decrypted by the intended recipient. We cannot read your messages.</p>
+    </div>
+
+    <p>Our encryption implementation uses:</p>
+    <ul>
+      <li><strong>NaCl (TweetNaCl)</strong> — an audited, high-security cryptography library.</li>
+      <li><strong>Sealed box (X25519 + XSalsa20-Poly1305)</strong> — for initial messages to new contacts.</li>
+      <li><strong>Session keys (Curve25519 Diffie-Hellman)</strong> — for ongoing conversations, derived from both parties' key pairs deterministically.</li>
+      <li><strong>Ed25519 signatures</strong> — for message authenticity.</li>
+    </ul>
+    <p>Your private key is generated on your device and stored in the Android Keystore (hardware-backed secure enclave where supported). It is never transmitted to our servers.</p>
+    <p>Public posts on the Mural (feed) are not encrypted, as they are intended to be publicly visible within your community scope.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="sharing">
+    <h2><span class="section-num">5</span> Data Sharing &amp; Third Parties</h2>
+    <p>We use the following third-party service providers to operate ResilientMesh. Each acts as a data processor under our instructions:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Provider</th>
+          <th>Purpose</th>
+          <th>Data shared</th>
+          <th>Policy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Supabase</strong></td>
+          <td>Cloud database, authentication, storage, real-time sync</td>
+          <td>Account data, encrypted messages, media, profile</td>
+          <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Google Firebase</strong></td>
+          <td>Push notification delivery (FCM)</td>
+          <td>FCM device token only (not message content)</td>
+          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do not share your data with any other third parties. We will disclose data if required by applicable law or valid legal process, and we will notify you when legally permitted to do so.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="retention">
+    <h2><span class="section-num">6</span> Data Retention</h2>
+    <ul>
+      <li><strong>Messages</strong> — stored until you or your contact deletes the conversation, or until your account is deleted. Disappearing messages are automatically deleted after the duration you set.</li>
+      <li><strong>Media</strong> — stored in cloud storage until the associated message is deleted.</li>
+      <li><strong>Account data</strong> — retained while your account is active. Deleted within 30 days of account deletion.</li>
+      <li><strong>Push tokens</strong> — cleared immediately when a delivery failure indicates the token is stale, or when you delete your account.</li>
+      <li><strong>Locally cached data</strong> — stored on your device in an encrypted SQLite database. Uninstalling the app removes all local data.</li>
+    </ul>
+  </section>
+
+  <!-- 7 -->
+  <section id="your-rights">
+    <h2><span class="section-num">7</span> Your Rights</h2>
+    <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+      <li><strong>Correction</strong> — update or correct inaccurate data via your profile settings.</li>
+      <li><strong>Deletion</strong> — delete your account and all associated data from within the app (Settings → Delete Account), or by contacting us.</li>
+      <li><strong>Portability</strong> — request an export of your data in a machine-readable format.</li>
+      <li><strong>Objection</strong> — object to processing of your data for specific purposes.</li>
+    </ul>
+    <p>To exercise any of these rights, please contact us at the address below. We will respond within 30 days.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="children">
+    <h2><span class="section-num">8</span> Children's Privacy</h2>
+    <p>ResilientMesh is not directed to children under the age of 13 (or 16 in the European Economic Area). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="security">
+    <h2><span class="section-num">9</span> Security</h2>
+    <p>We implement industry-standard security measures to protect your data:</p>
+    <ul>
+      <li>All data in transit is encrypted using TLS 1.2+.</li>
+      <li>Direct messages use end-to-end encryption (see Section 4).</li>
+      <li>Cryptographic private keys are stored in the Android Keystore (hardware-backed where available).</li>
+      <li>Our cloud infrastructure (Supabase) enforces Row Level Security (RLS) policies — each user can only access their own data.</li>
+      <li>Passwords are hashed using bcrypt and never stored in plaintext.</li>
+    </ul>
+    <p>No method of transmission or storage is 100% secure. If you discover a security vulnerability, please report it responsibly to our contact address below.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="changes">
+    <h2><span class="section-num">10</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make material changes, we will notify you through the app and update the "Last updated" date at the top of this page. Your continued use of ResilientMesh after the changes take effect constitutes your acceptance of the revised policy.</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="contact">
+    <h2><span class="section-num">11</span> Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+    <div class="contact-card">
+      <div class="contact-icon">✉️</div>
+      <div class="contact-info">
+        <strong>ResilientMesh Privacy</strong>
+        <p>Email: <a href="mailto:heitor.jeremias@outlook.com">heitor.jeremias@outlook.com</a></p>
+        <p>Response time: within 30 days</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 ResilientMesh. All rights reserved.</p>
+  <p style="margin-top:6px;">
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </p>
+</footer>
+
+</body>
+</html>
